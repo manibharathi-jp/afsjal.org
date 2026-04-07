@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(start chrome:*)",
+      "Bash(grep -rl \"fee\\\\|Fee\\\\|structure\\\\|xlsx\" E:/afsjal.org/ --include=*.php)",
+      "Bash(git init:*)",
+      "Bash(git remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
