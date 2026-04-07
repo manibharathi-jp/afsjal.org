@@ -27,7 +27,7 @@
               <li><a href="pdf/STANDARDIZATION OF AIR FORCE SCHOOL UNIFORM.pdf">STANDARDIZATION OF UNIFORM</a></li>
               <li><a href="schoolRules.php">SCHOOL RULES : GENERAL</a></li>
               <li><a href="guidelines.php">GUIDELINES TO PARENTS</a></li>
-              <li><a href="pdf/FEE_25-26.jpeg">FEES STRUCTURE 25-26 (VI - XII)</a></li>
+
               <li><a href="https://docs.google.com/document/d/1XsocofO2AKPHsLq71gtDkFskQRPZJ0Ev/edit?usp=sharing&ouid=116427241435829854487&rtpof=true&sd=true" target="_blank">ALMANAC 2025-26</a></li>
               </ul>
           </li>
