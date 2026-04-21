@@ -724,7 +724,137 @@ To engage young learners through a comprehensive curriculum that would enable pr
 </div>
 
 
-<!-- Second Modal -->
+<!-- Second Modal: TC Notice Alert -->
+<style>
+  @keyframes flashBorder {
+    0%, 100% { box-shadow: 0 0 0 4px #ff4500, 0 0 20px 6px #ff8c00; }
+    50% { box-shadow: 0 0 0 4px #ffd700, 0 0 30px 12px #ff4500; }
+  }
+  @keyframes pulseHeader {
+    0%, 100% { background-color: #cc0000; }
+    50% { background-color: #ff4500; }
+  }
+  @keyframes bellShake {
+    0%, 100% { transform: rotate(0deg); }
+    15% { transform: rotate(-15deg); }
+    30% { transform: rotate(12deg); }
+    45% { transform: rotate(-10deg); }
+    60% { transform: rotate(8deg); }
+    75% { transform: rotate(-5deg); }
+  }
+  #myModal_tc .modal-content {
+    animation: flashBorder 1.2s infinite;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  #myModal_tc .modal-header {
+    animation: pulseHeader 1.2s infinite;
+    color: #fff;
+    border-bottom: 3px solid #ffd700;
+    padding: 16px 20px;
+  }
+  #myModal_tc .bell-icon {
+    display: inline-block;
+    animation: bellShake 1s infinite;
+    font-size: 28px;
+    margin-right: 10px;
+  }
+  #myModal_tc .modal-title-text {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+  }
+  #myModal_tc .alert-badge {
+    background: #ffd700;
+    color: #cc0000;
+    font-weight: 800;
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  #myModal_tc .modal-body {
+    background: linear-gradient(135deg, #fff8e1 0%, #fff3e0 100%);
+    border-left: 6px solid #ff4500;
+    padding: 25px 25px 20px;
+  }
+  #myModal_tc .notice-text {
+    font-size: 16px;
+    color: #222;
+    line-height: 1.7;
+    font-weight: 500;
+  }
+  #myModal_tc .notice-text strong {
+    color: #cc0000;
+  }
+  #myModal_tc .highlight-box {
+    background: #fff3cd;
+    border: 2px dashed #ff8c00;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #7b3f00;
+    font-weight: 600;
+    text-align: center;
+  }
+  #myModal_tc .modal-footer {
+    background: #fff3e0;
+    border-top: 2px solid #ffd700;
+  }
+  #myModal_tc .btn-close-tc {
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    padding: 8px 28px;
+    border-radius: 5px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+  }
+  #myModal_tc .btn-close-tc:hover {
+    background-color: #ff4500;
+    color: white;
+  }
+</style>
+
+<div class="modal fade" id="myModal_tc" tabindex="-1" role="dialog" aria-labelledby="tcModalLabel" aria-hidden="true">
+  <div class="modal-dialog" style="margin: 150px auto; max-width: 520px;">
+    <div class="modal-content">
+      <div class="modal-header" style="display:flex; align-items:center; justify-content:space-between;">
+        <div>
+          <span class="bell-icon">&#128276;</span>
+          <span class="modal-title-text">Notice for Parents/Guardians</span>
+          <span class="alert-badge">&#9888; IMPORTANT</span>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="notice-text">
+          Parents/guardians who have applied for a
+          <strong>Transfer Certificate (TC)</strong> are requested to
+          check whether their <strong>caution money has been refunded</strong>.
+        </p>
+        <p class="notice-text" style="margin-top: 12px;">
+          If you have <strong>not received the refund</strong>, please contact the
+          <strong>school office at the earliest</strong> with the necessary details.
+        </p>
+        <div class="highlight-box">
+          &#128205; Contact the School Office immediately if your refund is pending!
+        </div>
+      </div>
+      <div class="modal-footer" style="justify-content:center;">
+        <button type="button" class="btn-close-tc" data-bs-dismiss="modal">OK, I Understand</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Third Modal -->
 <div class="modal fade" id="myModal2" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
   <div class="modal-dialog" style="margin: 200px auto;">
     <div class="modal-content">
@@ -785,8 +915,13 @@ To engage young learners through a comprehensive curriculum that would enable pr
     // Show the first modal on page load
     $('#myModal1').modal('show');
 
-    // Open the second modal when the first modal is fully hidden
+    // Open TC notice modal when first modal is closed
     $('#myModal1').on('hidden.bs.modal', function () {
+      $('#myModal_tc').modal('show');
+    });
+
+    // Open image modal when TC notice modal is closed
+    $('#myModal_tc').on('hidden.bs.modal', function () {
       $('#myModal2').modal('show');
     });
   });
