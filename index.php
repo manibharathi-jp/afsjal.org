@@ -61,6 +61,27 @@
 
   <!-- ======= Hero Section ======= -->
 
+  <style>
+  /* The carousel is driven by Bootstrap 4 JS (which toggles the -left/-right
+     classes) while assets/vendor/bootstrap is Bootstrap 5 CSS (which only
+     styles -start/-end). Without these rules the incoming slide never
+     translates into view, so the transition shows a blank/frozen frame.
+     Re-declare Bootstrap 4's directional transforms for this carousel. */
+  #carouselExampleIndicators .carousel-item-left,
+  #carouselExampleIndicators .carousel-item-prev:not(.carousel-item-right) {
+    transform: translateX(-100%);
+  }
+  #carouselExampleIndicators .carousel-item-right,
+  #carouselExampleIndicators .carousel-item-next:not(.carousel-item-left) {
+    transform: translateX(100%);
+  }
+  /* Listed last: the incoming slide settles at 0 once its direction class lands. */
+  #carouselExampleIndicators .carousel-item-next.carousel-item-left,
+  #carouselExampleIndicators .carousel-item-prev.carousel-item-right {
+    transform: translateX(0);
+  }
+  </style>
+
   <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
     <ol class="carousel-indicators">
       <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
@@ -71,10 +92,21 @@
       <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="6"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="7"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="8"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="9"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="10"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="11"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="12"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="13"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="14"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="15"></li>
     </ol>
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img class="d-block w-100" src="assets\img\mydownloads\ban_career_counselling_10-08.jpeg" alt="Career Counselling 10 August 2026">
+        <img class="d-block w-100" src="assets\img\mydownloads\ban_career_counselling_2026_1.jpeg" alt="Career Counselling 2026">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\mydownloads\ban_career_counselling_2026_2.jpeg" alt="Career Counselling 2026">
       </div>
       <div class="carousel-item">
         <img class="d-block w-100" src="assets\img\mydownloads\ban_investiture_26-27.jpeg" alt="First slide">
@@ -119,10 +151,6 @@
       <div class="carousel-item">
         <img class="d-block w-100" src="assets\img\mydownloads\ban_cyber.jpeg" alt="First slide">
       </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="assets\img\banner_investiture_26-27.jpeg" alt="Investiture Ceremony 2026-27">
-      </div>
-
        <!--<div class="carousel-item ">
         <img class="d-block w-100" src="assets\img\mydownloads\ban-09-01.jpeg" alt="First slide">
       </div>

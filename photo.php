@@ -129,6 +129,7 @@
       'atl_inag_2024'                     => 'ATL Inauguration',
       'meraDesh'                          => 'Meri Mati Mera Desh',
       'amritKalash'                       => 'Amrit Kalash Yatra',
+      'career_counselling_2026'           => 'CAREER COUNSELLING 2026',
       'INVESTITURE 2026'                  => 'INVESTITURE 2026',
       'Investiture_2026'                  => 'INVESTITURE 2026',
       'investiture_2026'                  => 'INVESTITURE 2026',
