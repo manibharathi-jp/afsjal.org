@@ -69,13 +69,30 @@
       <li data-target="#carouselExampleIndicators" data-slide-to="3"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="4"></li>
       <li data-target="#carouselExampleIndicators" data-slide-to="5"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="6"></li>
+      <li data-target="#carouselExampleIndicators" data-slide-to="7"></li>
     </ol>
     <div class="carousel-inner">
       <div class="carousel-item active">
-        <img class="d-block w-100" src="assets\img\banner20.jpeg" alt="First slide">
+        <img class="d-block w-100" src="assets\img\mydownloads\ban_career_counselling_10-08.jpeg" alt="Career Counselling 10 August 2026">
       </div>
       <div class="carousel-item">
-        <img class="d-block w-100" src="assets\img\banner201.jpeg" alt="First slide">
+        <img class="d-block w-100" src="assets\img\mydownloads\ban_investiture_26-27.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\bannnner1.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\bannnner2.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\bannerss1.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\bannerss2.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\bannerss3.jpeg" alt="First slide">
       </div>
       <div class="carousel-item">
         <img class="d-block w-100" src="assets\img\bannner1.jpeg" alt="First slide">
@@ -83,8 +100,27 @@
       <div class="carousel-item">
         <img class="d-block w-100" src="assets\img\bannner2.jpeg" alt="First slide">
       </div>
+       <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\B1.jpeg" alt="First slide">
+      </div>
+       <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\b2.jpeg" alt="First slide">
+      </div> 
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\b3.jpeg" alt="First slide">
+      </div>
+
+       <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\b4.jpeg" alt="First slide">
+      </div>
+       <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\b5.jpeg" alt="First slide">
+      </div>
       <div class="carousel-item">
         <img class="d-block w-100" src="assets\img\mydownloads\ban_cyber.jpeg" alt="First slide">
+      </div>
+      <div class="carousel-item">
+        <img class="d-block w-100" src="assets\img\banner_investiture_26-27.jpeg" alt="Investiture Ceremony 2026-27">
       </div>
 
        <!--<div class="carousel-item ">
@@ -189,8 +225,7 @@
               <div class="card-body">
                 <p class="card-text">
                 <div class="d-flex justify-content-center">
-                    
-                        <img src="assets/img/mydownloads/pay.jpg" class="img-fluid" style="max-width: 75%;" alt="Payment Image">
+                    <img src="assets/img/mydownloads/pay.jpg" class="img-fluid" style="max-width: 75%;" alt="Payment Image">
                         
                 </div>
                 <div class="text-center mt-2">
@@ -208,7 +243,39 @@
               </div>
 
               <div class="card-body" style="max-height: 350px; overflow-y: auto;">
+                
+                <a href="pdf/PT-I VI_X DATESHEET_PORTION.pdf" target="_blank">
+                  <p class="card-text">
+                  CLASS VI-X PT-I DATESHEET & PORTION
+                    <img src="assets\img\mydownloads\gifs\9.gif" style="width: 40px; height: auto;">
+                  </p>
+                </a>
+                <hr>
 
+                <a href="pdf/Text Book_Academic session 2026-27.pdf" target="_blank">
+                  <p class="card-text">
+                  TEXT BOOK ACADEMIC SESSION 2026-27
+                    <img src="assets\img\mydownloads\gifs\9.gif" style="width: 40px; height: auto;">
+                  </p>
+                </a>
+                <hr>
+
+                <a href="pdf/defaulter_list.pdf" target="_blank">
+                  <p class="card-text">
+                    Defaulter List 2026-27
+                    <img src="assets\img\mydownloads\gifs\9.gif" style="width: 40px; height: auto;">
+                  </p>
+                </a>
+                <hr>
+
+                <a href="pdf/Late_fee.pdf" target="_blank">
+                  <p class="card-text">
+                  LATE FEE 
+                    <img src="assets\img\mydownloads\gifs\9.gif" style="width: 40px; height: auto;">
+                  </p>
+                </a>
+                <hr>
+                
                <a href="assets/Fee_structure_26-27.xlsx" target="_blank">
                 <p class="card-text">
                 FEE STRUCTURE 2026-27
@@ -217,7 +284,7 @@
                </a>
                 <hr>
 
-        <a href="pdf/CLASS X _PREBOARD-I AND CLASS VI-VIII PERIODIC TEST -II DATESHEET  & SYLLABUS.pdf" target="_blank">
+       <!-- <a href="pdf/CLASS X _PREBOARD-I AND CLASS VI-VIII PERIODIC TEST -II DATESHEET  & SYLLABUS.pdf" target="_blank">
                 <p class="card-text">
                 CLASS X _PREBOARD-I AND CLASS VI-VIII PERIODIC TEST -II DATESHEET  & SYLLABUS
                   <img src="assets\img\mydownloads\gifs\8.gif" style="width: 40px; height: auto;">
@@ -313,7 +380,7 @@
                   <img src="assets\img\mydownloads\gifs\8.gif" style="width: 40px; height: auto;">
                 </p>
                </a>
-                <hr>
+                <hr>-->
               </div>
             </div>
           </div>
@@ -324,6 +391,12 @@
                 Videos
               </div>
               <div class="card-body">
+                <div class="embed-responsive embed-responsive-16by9">
+                  <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/8U29Aj1q2Kw"
+                    allowfullscreen></iframe>
+                </div>
+                <br />
+
                 <div class="embed-responsive embed-responsive-16by9">
                   <iframe class="embed-responsive-item" src="https://www.youtube.com/embed/3YOroOqIsxY"
                     allowfullscreen></iframe>
@@ -346,6 +419,14 @@
               </div>
               <div class="card-body scrollbody">
                 <div class="card-text-wrapper">
+                  <p class="card-text scrolltext">Career Counselling Session for parents and students of class IX -XII on 10 Aug 2026</p>
+                  <p class="card-text scrolltext">Summer Camp 2026</p>
+                  <p class="card-text scrolltext">Student Council Election on 14 July 2026</p>
+                  <p class="card-text scrolltext">Summer Camp 2026 ( 08 - 19 June 2026)</p>
+                  <p class="card-text scrolltext">International Yoga Day celebration on 20 June 2026</p>
+                  <p class="card-text scrolltext">School Reopens on 22 June 2026</p>
+
+                <!--<p class="card-text scrolltext">Summer vacation from 9 May to 21 June 2026.School reopens on 22 June 2026 (Monday)</p> 
                 <p class="card-text scrolltext">Board Examination Class XII & X commence from 17 Feb 2026</p>
                 <p class="card-text scrolltext">Annual Day Celebration on 21 Nov 25</p>
                 <p class="card-text scrolltext">ACAS(EDN) visit on 01 Dec 2025</p>
@@ -354,7 +435,7 @@
                 <p class="card-text scrolltext">Sr secondary Board Practical's from 05 Jan 2026- 16 Jan 2026</p>
                 <p class="card-text scrolltext">Republic Ceremony on 26 Jan 2026</p>
                 <p class="card-text scrolltext">Farewell ceremony for class XII & X on 31 Jan 2026</p>
-<!-- 
+ 
                    <p class="card-text scrolltext">Annual Sports Day celebration on 31 Oct 25</p>
                     
                    <p class="card-text scrolltext">CYBER HYGIENE MUN  ON 10 & 11 OCT 2025</p>
@@ -567,7 +648,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
     </div>
   </div> -->
 
-    <!-- <div class="modal fade" id="myModal" role="dialog">
+  <!--<div class="modal fade" id="myModal" role="dialog">
     <div class="modal-dialog" style="margin: 200px auto;">
       <div class="modal-content">
         <div class="modal-header" style="background-color: #0973bd">
@@ -581,8 +662,25 @@ To engage young learners through a comprehensive curriculum that would enable pr
         </div>
       </div>
     </div>
-  </div> -->
+  </div>-->
 
+  <div class="modal fade" id="myModal3" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog" style="margin: 200px auto;">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color:rgb(188, 216, 236); color: black;">
+       
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+        <div class="modal-body" style="min-height:30px;">
+          <img src="assets\img\airforce_tc.JPG" alt="Qualification Requirements" class="img-fluid rounded" />
+        </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
   <div class="modal fade" id="myModal1" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
   <div class="modal-dialog" style="margin: 200px auto;">
     <div class="modal-content">
@@ -665,9 +763,9 @@ To engage young learners through a comprehensive curriculum that would enable pr
           <p>APPLICATION FORM 2026</p>
           <a href="assets\img\APPLICATION_FORM.docx" target="_blank">Click to download here</a>
           <br><br>
-          <p>Advertisement for Vacancies</p>
+          <!--<p>Advertisement for Vacancies</p>
           <a href="assets\img\Advertisement_for_Vacancies__2026_.jpg" target="_blank">Click to download here</a>
-          <br><br>
+          <br><br>-->
           <p>STAFF MANDATORY QUALIFICATION FOR THE APPLIED POST</p>
           <a href="assets\img\Qualification_Requirements_Vacancies.pdf" target="_blank">Click to download here</a>
           <br><br>
@@ -676,7 +774,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
         </div>
 
         <!-- Section: Fee Structure 2026-27 -->
-        <div style="border:2px solid #0973bd; border-radius:8px; padding:15px; margin-top:15px; background-color:#e8f4fd;">
+        <!--<div style="border:2px solid #0973bd; border-radius:8px; padding:15px; margin-top:15px; background-color:#e8f4fd;">
           <h5 style="text-align:center; font-weight:700; color:#fff; background-color:#0973bd; padding:10px; border-radius:5px; margin:-15px -15px 15px -15px;">
             Fee Structure 2026-27
           </h5>
@@ -684,6 +782,16 @@ To engage young learners through a comprehensive curriculum that would enable pr
           <div style="text-align:center;">
             <a href="assets/Fee_structure_26-27.xlsx" target="_blank" class="btn" style="background-color:#0973bd; color:white; padding:8px 25px;">Download Here</a>
           </div>
+        </div>-->
+         <!-- Section 4: Admission List for Primary -->
+        <div style="border:2px solid #2d1096; border-radius:8px; padding:15px; margin-top:15px; background-color:#f0fff4;">
+          <h5 style="text-align:center; font-weight:700; color:#fff; background-color:#28a745; padding:10px; border-radius:5px; margin:-15px -15px 15px -15px;">
+            Admission to Class XI 2026-27
+          </h5>
+          <p>Admission to Class XI 2026-27 for Science and Commerce stream</p>
+          <a href="https://forms.gle/CWzX6LZUsXibP5YF7" target="_blank">Click to here</a>
+          <br><br>
+          
         </div>
 
         <!-- Section 4: Admission List for Primary -->
@@ -854,6 +962,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
   </div>
 </div>
 
+
 <!-- Third Modal -->
 <div class="modal fade" id="myModal2" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
   <div class="modal-dialog" style="margin: 200px auto;">
@@ -863,14 +972,15 @@ To engage young learners through a comprehensive curriculum that would enable pr
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body" style="min-height:30px;">
-        <img src="assets\img\mydownloads\air3.jpeg" alt="Vacancy Advertisement" class="img-fluid rounded" />
+        <img src="assets\img\toppers_25.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
       </div>
+
       <div class="modal-body" style="min-height:30px;">
-        <img src="assets\img\mydownloads\air1.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
+        <img src="assets\img\air1.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
       </div>
      
       <div class="modal-body" style="min-height:30px;">
-       <img src="assets\img\mydownloads\air2.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
+       <img src="assets\img\air2.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
       </div>
 
       <div class="modal-footer">
@@ -880,7 +990,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
   </div>
 </div>
 
-<!-- <div class="modal fade" id="myModal3" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
+<div class="modal fade" id="myModal4" tabindex="-1" role="dialog" aria-labelledby="modal1Label" aria-hidden="true">
   <div class="modal-dialog" style="margin: 200px auto;">
     <div class="modal-content">
       <div class="modal-header" style="background-color:rgb(188, 216, 236); color: black;">
@@ -889,7 +999,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
       </div>
      
       <div class="modal-body" style="min-height:30px;">
-       <img src="assets\img\mydownloads\air3.jpeg" alt="Qualification Requirements" class="img-fluid rounded" />
+       <img src="assets\img\air01.JPG" alt="Qualification Requirements" class="img-fluid rounded" />
       </div>
 
       <div class="modal-footer">
@@ -897,7 +1007,7 @@ To engage young learners through a comprehensive curriculum that would enable pr
       </div>
     </div>
   </div>
-</div> -->
+</div> 
 
 
   <!-- <script type="text/javascript">
@@ -913,17 +1023,26 @@ To engage young learners through a comprehensive curriculum that would enable pr
   <script>
   $(document).ready(function () {
     // Show the first modal on page load
-    $('#myModal1').modal('show');
+    $('#myModal_tc').modal('show');
 
     // Open TC notice modal when first modal is closed
-    $('#myModal1').on('hidden.bs.modal', function () {
-      $('#myModal_tc').modal('show');
+    $('#myModal_tc').on('hidden.bs.modal', function () {
+      $('#myModal2').modal('show');
     });
-
+    /*        
     // Open image modal when TC notice modal is closed
     $('#myModal_tc').on('hidden.bs.modal', function () {
       $('#myModal2').modal('show');
     });
+
+    $('#myModal2').on('hidden.bs.modal', function () {
+      $('#myModal3').modal('show');
+    });
+    /*
+    $('#myModal3').on('hidden.bs.modal', function () {
+      $('#myModal4').modal('show');
+    });
+    */
   });
 </script>
 

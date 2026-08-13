@@ -28,7 +28,7 @@
               <li><a href="schoolRules.php">SCHOOL RULES : GENERAL</a></li>
               <li><a href="guidelines.php">GUIDELINES TO PARENTS</a></li>
 
-              <li><a href="https://docs.google.com/document/d/1XsocofO2AKPHsLq71gtDkFskQRPZJ0Ev/edit?usp=sharing&ouid=116427241435829854487&rtpof=true&sd=true" target="_blank">ALMANAC 2025-26</a></li>
+              <li><a href="https://docs.google.com/document/d/1iPYGOotLpTj21Gq7-WfOc-2Xf9FGun-h/edit?usp=sharing&ouid=116427241435829854487&rtpof=true&sd=true" target="_blank">ALMANAC 2026-27</a></li>
               </ul>
           </li>
 
@@ -41,8 +41,9 @@
         <li><a href="inaugaration.php">CCA Inauguration</a></li>
       </ul>
     </li>
-        <li><a href="pdf/CCA-PRI.pdf">CCA PRIMARY </a></li>
-				<li><a href="pdf/CCA-SEC.pdf">CCA SECONDARY</a></li>
+        <li><a href="pdf/PRIMARY CCA HOUSE WISE COMPETITION REPORT1.pdf">CCA PRIMARY I</a></li>
+        <li><a href="pdf/PRIMARY CCA CLASS WISE COMPETITION REPORT.pdf">CCA PRIMARY II</a></li>
+				<li><a href="pdf/CCA SECONDARY.pdf">CCA SECONDARY</a></li>
         
              
             </ul>
@@ -100,8 +101,9 @@
 
           <li class="dropdown"><a href=""><span>Achievements <i class="bi bi-chevron-down"></i></span></a>
             <ul>
-			  <li><a href="pdf/ACHIEVEMENTS_2024-25.pdf" target="_blank">Achievements 2024-2025</a></li>
-              <li><a href="achievements23-24.php">Achievements 2023-2024</a></li>
+			  <li><a href="pdf/ACHIEVEMENTS 2025_2026.pdf" target="_blank">Achievements 2025-2026</a></li>
+       
+        <li><a href="achievements23-24.php">Achievements 2023-2024</a></li>
               <li><a href="achievements22-23.php">Achievements 2022-2023</a></li>
               <li><a href="pdf/ACHIEVEMENTS 2021-22.pdf" target="_blank">Achievements 2021-2022</a></li>
               <li><a href="pdf/Achievements 2019-20.pdf" target="_blank">Achievements 2019-2020</a></li>
@@ -128,16 +130,16 @@
               <li><a href="disclosure/b2.pdf">Society Reg Certificate</a></li>
               <li><a href="disclosure/b3.pdf">Final_NOC</a></li>
               <li><a href="disclosure/b4.pdf">Rec_by_CBSE</a></li>
-              <li><a href="disclosure/b5.pdf">Building Certificate</a></li>
-              <li><a href="disclosure/b6.pdf">Fire_Safety</a></li>
+              <li><a href="disclosure/Building safety certificate.pdf">Building Certificate</a></li>
+              <li><a href="disclosure/Fire safety certificate.pdf">Fire_Safety</a></li>
               <li><a href="disclosure/b7.pdf">Deo</a></li>
-              <li><a href="disclosure/b8.pdf">Sanitary Certificate</a></li>
-              <li><a href="disclosure/c1.pdf">Fee Structure_2024-25</a></li>
-              <li><a href="disclosure/c2.pdf">Annual Calendar</a></li>
-              <li><a href="disclosure/c3.pdf">SMC</a></li>
-              <li><a href="disclosure/c4.pdf">PTA Members</a></li>
-              <li><a href="disclosure/c5.pdf">List of 3 Years Result of Board Exams</a></li>
- <li style="display:none;"><a href="https://ovvius.com">ovvius.com</a></li>
+              <li><a href="disclosure/water and sanitary condition certificate.pdf">Sanitary Certificate</a></li>
+              <li><a href="disclosure/fs1.pdf">Fee Structure_2026-27</a></li>
+              <li><a href="disclosure/anual_cal.pdf">Annual Calendar</a></li>
+              <li><a href="disclosure/SMC 2026-27.pdf">SMC</a></li>
+              <li><a href="disclosure/PTA 2026-27.pdf">PTA Members</a></li>
+              <li><a href="disclosure/Result analysis 23-24, 24-25, 25-26.pdf">List of 3 Years Result of Board Exams</a></li>
+              <li style="display:none;"><a href="https://ovvius.com">ovvius.com</a></li>
 
             </ul>
           </li>

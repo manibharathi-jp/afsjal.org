@@ -212,26 +212,18 @@
                         </tr>
                     </thead>
                     <tbody>
+
                         <tr>
                             <td>01</td>
-                            <td>Mrs Usha Joseph</td>
-                            <td>B Sc B Ed </td>
-                            <td>TGT- Science </td>
-                            <td>15-09-1997</td>
-                            <td>Permanent</td>
-                        </tr>
-                        <tr>
-                            <td>02</td>
                             <td>Ms Anitha Sharma</td>
                             <td>BA B P Ed</td>
                             <td>TGT- PET</td>
                             <td>02-04-1998</td>
                             <td>Permanent</td>
-                        </tr>
-                        
+                        </tr>                   
                         
                         <tr>
-                            <td>03</td>
+                            <td>02</td>
                             <td>Mrs Aruna Ramesh</td>
                             <td>MA B Ed</td>
                             <td>TGT-Social studies</td>
@@ -239,7 +231,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>04</td>
+                            <td>03</td>
                             <td>Mrs Shoma KS</td>
                             <td>MA B Ed</td>
                             <td>TGT-English</td>
@@ -247,7 +239,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>05</td>
+                            <td>04</td>
                             <td>Ms Geeta Kumari</td>
                             <td>MSc B Ed</td>
                             <td>TGT-Maths</td>
@@ -255,7 +247,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>06</td>
+                            <td>05</td>
                             <td>Mrs N Vijayalakshmi</td>
                             <td>BA B Ed</td>
                             <td>TGT-Social Science </td>
@@ -263,7 +255,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>07</td>
+                            <td>06</td>
                             <td>Mrs Sudeshna Bhatacharya</td>
                             <td>BA Dip in Music</td>
                             <td>TGT-Music</td>
@@ -272,7 +264,7 @@
                         </tr>
                        
                         <tr>
-                            <td>08</td>
+                            <td>07</td>
                             <td>Mrs Madhumita Bose</td>
                             <td>BA , MA(Psychology)</td>
                             <td>TGT-Health & wellness</td>
@@ -280,7 +272,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>09</td>
+                            <td>08</td>
                             <td>Mrs SP Asha</td>
                             <td>B.Sc,B.Ed,PGDCA</td>
                             <td>TGT-Computer</td>
@@ -289,7 +281,7 @@
                         </tr>
                         <tr>
                         <tr>
-                            <td>10</td>
+                            <td>09</td>
                             <td>Mrs Sharmi Y</td>
                             <td>BCA,B.Ed</td>
                             <td>TGT-Maths</td>
@@ -297,7 +289,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>11</td>
+                            <td>10</td>
                             <td>Mrs Sudhansubala Mishra</td>
                             <td>MA, BA, B.Ed</td>
                             <td>TGT-English</td>
@@ -305,7 +297,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>12</td>
+                            <td>11</td>
                             <td>Mrs Shimi Paul</td>
                             <td>MSC,BSC,B.Ed</td>
                             <td>TGT-Science</td>
@@ -313,7 +305,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>13</td>
+                            <td>12</td>
                             <td>Mrs Suvarnmala</td>
                             <td>MA, B Ed</td>
                             <td>TGT-Sanskrit</td>
@@ -321,7 +313,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>14</td>
+                            <td>13</td>
                             <td>Mr Arun Kumar L</td>
                             <td>B.VA,Dip.GD</td>
                             <td>TGT-Drawing</td>
@@ -329,7 +321,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>15</td>
+                            <td>14</td>
                             <td>Mr Kirti Kumar</td>
                             <td>MA, B Ed</td>
                             <td>TGT-Hindi</td>
@@ -337,7 +329,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>16</td>
+                            <td>15</td>
                             <td>Mrs.Sreekala.J</td>
                             <td>MA Eng.,B Ed.,</td>
                             <td>TGT English</td>
@@ -345,23 +337,16 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>17</td>
+                            <td>16</td>
                             <td>Mrs Deepna KS</td>
                             <td>B Sc.,B Ed.,</td>
                             <td>CTET TGT</td>
                             <td>07-04-2022</td>
                             <td>Permanent</td>
                         </tr>
+
                         <tr>
-                            <td>18</td>
-                            <td>Mrs Srividhya</td>
-                            <td>B Sc.,B Ed.</td>
-                            <td>TGT Maths</td>
-                            <td>01-07-2022</td>
-                            <td>Permanent</td>
-                        </tr>
-                        <tr>
-                            <td>19</td>
+                            <td>17</td>
                             <td>Mrs Sowmya S</td>
                             <td>BSc., B.Ed, Maths</td>
                             <td>TGT Maths</td>
@@ -369,44 +354,38 @@
                             <td>Permanent</td>
                         </tr>                      
                         <tr>
-                            <td>20</td>
+                            <td>18</td>
                             <td>Mrs Puja Bharti</td>
                             <td>MA, B.Ed</td>
                             <td>TGT Hindi</td>
                             <td>05.07.2023</td>
                             <td>Probation</td>
-                        </tr>
-                        
-                        
+                        </tr>                    
 
                          <tr>
-                            <td>21</td>
+                            <td>19</td>
                             <td>Mrs Dhanyashree P.S</td>
                             <td>BA, B.Ed, TTC, PG DELT</td>
                             <td>TGT</td>
                             <td>07.04.2025</td>
                             <td>Probation</td>
                         </tr>
-
-                         <tr>
-                            <td>22</td>
-                            <td>Mrs Sudha Sah</td>
-                            <td>BA, B.Ed, NTT</td>
-                            <td>TGT</td>
-                            <td>18.09.2025</td>
+                        <tr>
+                            <td>20</td>
+                            <td>Mrs Shiwani</td>
+                            <td>Msc, BA, B.Ed</td>
+                            <td>TGT - Maths</td>
+                            <td>01.04.2026</td>
                             <td>Contractual</td>
                         </tr>
+                        <tr><td>21</td><td>Mrs. Kavita Rani</td><td>MA, BA, B.Ed</td><td>TGT- Hindi</td><td>01.04.2026</td><td>Probation</td></tr>
+                        <tr><td>22</td><td>Jyoti</td><td>MSc, BSc, B.Ed</td><td>TGT- Science</td><td>01.04.2026</td><td>Probation</td></tr>
+                        <tr><td>23</td><td>Sindhu G Nair</td><td>MA, BA, B.Ed</td><td>TGT-Social Science</td><td>01.04.2026</td><td>Probation</td></tr>
+                        <tr><td>24</td><td>Leeba Baby</td><td>MA, BA, B.Ed</td><td>TGT-English</td><td>01.04.2026</td><td>Probation</td></tr>
+                        <tr><td>25</td><td>Mrs Rekha</td><td>MSc (Physics) B. Ed</td><td>TGT- Maths</td><td>22.06.2026</td><td>Contractual</td></tr>
+                        <tr><td>26</td><td>Mrs Kirti Tyagi</td><td>BSc B Ed</td><td>TGT- Science</td><td>22.06.2026</td><td>Contractual</td></tr>
+                        <tr><td>27</td><td>Mrs Suman Pandey</td><td>MA M Ed</td><td>TGT- Hindi</td><td>22.06.2026</td><td>Contractual</td></tr>
 
-                         <tr>
-                            <td>23</td>
-                            <td>Mrs Sunitha Maurya</td>
-                            <td>BA, MA, B.Ed, CTET, NET</td>
-                            <td>TGT</td>
-                            <td>07.10.2025</td>
-                            <td>Contractual</td>
-                        </tr>
-
-                       
                     </tbody>
                 </table>
             </div>
@@ -427,8 +406,8 @@
                     <tbody>
                         <tr>
                             <td>1</td>
-                            <td>Mrs Syeda Shameeda Tabassum</td>
-                            <td>M Sc, B Ed ,PGDEA</td>
+                            <td>Dr. Syeda Shameeda Tabassum</td>
+                            <td>PD, M Sc, B Ed ,PGDEA</td>
                             <td>HM</td>
                             <td>21-06-2021</td>
                             <td>Permanent</td>
@@ -452,13 +431,13 @@
                     </thead>
                     <tbody>
 
-
-                        <td>1</td>
-                        <td>Mrs Savita Goel</td>
-                        <td>B Sc B Ed</td>
-                        <td>PRT</td>
-                        <td>01-04-2008</td>
-                        <td>Permanent</td>
+                        <tr>
+                            <td>1</td>
+                            <td>Mrs Savita Goel</td>
+                            <td>B Sc B Ed</td>
+                            <td>PRT</td>
+                            <td>01-04-2008</td>
+                            <td>Permanent</td>
                         </tr>
                         <tr>
                             <td>2</td>
@@ -470,14 +449,6 @@
                         </tr>
                         <tr>
                             <td>3</td>
-                            <td>Mrs Prativa Nayak</td>
-                            <td>M A B Ed</td>
-                            <td>PRT</td>
-                            <td>04.04.2008</td>
-                            <td>Permanent</td>
-                        </tr>
-                        <tr>
-                            <td>4</td>
                             <td>Mrs Sangeeta Kulhari</td>
                             <td>(SUPW) BA B Ed.Dip in Drawing & Painting</td>
                             <td>PRT</td>
@@ -485,7 +456,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>5</td>
+                            <td>4</td>
                             <td>Mrs Sunita A K </td>
                             <td>MA TTC,B.Ed.,</td>
                             <td>PRT </td>
@@ -493,7 +464,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>6</td>
+                            <td>5</td>
                             <td>Mrs Raj bala R</td>
                             <td>B,Sc,B.Ed</td>
                             <td>PRT</td>
@@ -501,22 +472,23 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>7</td>
+                            <td>6</td>
                             <td>Mrs Cisy Mathew </td>
                             <td>B,Sc,B.Ed</td>
                             <td>PRT </td>
                             <td>01.08.2011</td>
                             <td>Permanent</td>
                         </tr>
-                        <td>8</td>
-                        <td>Mrs Prabha patel</td>
-                        <td>BSc.B.Ed</td>
-                        <td>PRT</td>
-                        <td>01.10.2015</td>
-                        <td>Permanent</td>
+                        <tr>
+                            <td>7</td>
+                            <td>Mrs Prabha patel</td>
+                            <td>BSc.B.Ed</td>
+                            <td>PRT</td>
+                            <td>01.10.2015</td>
+                            <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>9</td>
+                            <td>8</td>
                             <td>Mrs. Minoo Prasad</td>
                             <td>BA, B. Ed</td>
                             <td>PRT</td>
@@ -524,7 +496,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>10</td>
+                            <td>9</td>
                             <td>Mrs Prasanna C</td>
                             <td>B.Sc,B.Ed</td>
                             <td>PRT</td>
@@ -533,7 +505,7 @@
                         </tr>
 
                         <tr>
-                            <td>11</td>
+                            <td>10</td>
                             <td>Mrs Veena Verma</td>
                             <td>BA,BE.d</td>
                             <td>PRT</td>
@@ -541,7 +513,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>12</td>
+                            <td>11</td>
                             <td>Mrs Rekha K R</td>
                             <td>BSC,BE.d,NTT</td>
                             <td>PRT</td>
@@ -549,7 +521,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>13</td>
+                            <td>12</td>
                             <td>Mrs Priyanka Kumari</td>
                             <td>M Sc, B Ed</td>
                             <td>PRT</td>
@@ -558,7 +530,7 @@
                         </tr>
                       
                         <tr>
-                            <td>14</td>
+                            <td>13</td>
                             <td>Mrs Shilpa Jaiswal</td>
                             <td>B Sc, B Ed</td>
                             <td>PRT</td>
@@ -566,7 +538,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>15</td>
+                            <td>14</td>
                             <td>Mrs Sreelatha Prakash</td>
                             <td>BA, B Ed</td>
                             <td>PRT</td>
@@ -575,120 +547,132 @@
                         </tr>
                       
                         <tr>
-                            <td>16</td>
+                            <td>15</td>
                             <td>Mrs Sunitha</td>
                             <td>BA, B.Ed</td>
                             <td>PRT</td>
                             <td>21-06-2022</td>
                             <td>Permanent</td>
                         </tr>
-
                         <tr>
-                            <td>17</td>
+                            <td>16</td>
                             <td>Pratibha Yadav</td>
                             <td>BA B.Ed, MA (History), B PEd</td>
                             <td>PRT</td>
                             <td>23-08-2022</td>
                             <td>Permanent</td>
                         </tr>
-
                         <tr>
-                            <td>18</td>
-                            <td>Mrs Saritha Vasudevan</td>
-                            <td>B Sc, B Ed</td>
-                            <td>PRT</td>
-                            <td>22.04.2024</td>
-                            <td>Contractual</td>
-                        </tr>
-                        <tr>
-                            <td>19</td>
+                            <td>17</td>
                             <td>Mrs Nisha Thakur</td>
                             <td>M.Com, B Ed</td>
                             <td>PRT</td>
                             <td>22.04.2024</td>
                             <td>Probation</td>
                         </tr>
-                        <tr>
-                            <td>20</td>
-                            <td>Mrs Poonam Kumari</td>
-                            <td>MA, B Ed</td>
-                            <td>PRT</td>
-                            <td>22.04.2024</td>
-                            <td>Contractual</td>
-                        </tr>
-                        <tr>
-                            <td>21</td>
-                            <td>Mrs Richa Tiwari</td>
-                            <td>MA, B Ed</td>
-                            <td>PRT</td>
-                            <td>22.04.2024</td>
-                            <td>Contractual</td>
-                        </tr>
-
-
                          <tr>
-                            <td>22</td>
+                            <td>18</td>
                             <td>Mrs Sandiya Vijay Prakash</td>
                             <td>Mcom, Bcom, D.EL.Ed</td>
                             <td>PRT</td>
                             <td>01.04.2025</td>
                             <td>Probation</td>
+                            </td>Contractual</td>
                         </tr>
-
-
-                        
-
-                         <tr>
-                            <td>23</td>
-                            <td>Mrs Rashmi Rani</td>
-                            <td>Mcom, Bcom, B.Ed</td>
-                            <td>PRT</td>
-                               <td>07.04.2025</td>
-                            <td>Contractual</td>
-                        </tr>
-
                           <tr>
-                            <td>24</td>
-                            <td>Mrs Leeba Baby</td>
-                            <td>MA, BA, B Ed, NTT</td>
+                            <td>19</td>
+                            <td>Mrs Shruti</td>
+                            <td>Bcom, B ED in Special Education</td>
                             <td>PRT</td>
-                            <td>09.04.2025</td>
+                            <td>01.04.2026</td>
                             <td>Contractual</td>
                         </tr>
-
-                           <tr>
-                            <td>25</td>
+                        <tr>
+                            <td>20</td>
+                            <td>Mrs Richa Tiwari</td>
+                            <td>MA ,BEd</td>
+                            <td>PRT</td>
+                            <td>07.04.2025</td>
+                            <td>Probation</td>
+                        </tr>
+                        <tr>
+                            <td>21</td>
+                            <td>Mrs Rashmi Rani</td>
+                            <td>Mcom, Bcom B Ed,</td>
+                            <td>PRT</td>
+                            <td>07.04.2025</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>22</td>
                             <td>Mrs Kiran Mehra</td>
-                            <td>Bcom, B ED, ECCE</td>
+                            <td>Bcom B Ed, ECCE</td>
                             <td>PRT</td>
                             <td>15.04.2025</td>
                             <td>Contractual</td>
                         </tr>
-
-                          <tr>
-                            <td>26</td>
-                            <td>Mrs Shruti</td>
-                            <td>Bcom, B ED in Special Education</td>
+                        <tr>
+                            <td>23</td>
+                            <td>Ms Amrutha C J</td>
+                            <td>BSc D El Ed</td>
                             <td>PRT</td>
-                            <td>28.04.2025</td>
+                            <td>22.06.2026</td>
+                            <td>Probation</td>
+                        </tr>
+                        <tr>
+                            <td>24</td>
+                            <td>Mrs Ranjitha H C</td>
+                            <td>MA D Ed</td>
+                            <td>PRT</td>
+                            <td>22.06.2026</td>
+                            <td>Probation</td>
+                        </tr>
+                        <tr>
+                            <td>25</td>
+                            <td>Mrs Monika Dahiya</td>
+                            <td>MS c B Ed</td>
+                            <td>PRT</td>
+                            <td>22.06.2026</td>
                             <td>Contractual</td>
                         </tr>
-
+                        <tr>
+                            <td>26</td>
+                            <td>Mrs Keerthana Nair</td>
+                            <td>MA B Ed</td>
+                            <td>PRT</td>
+                            <td>22.06.2026</td>
+                            <td>Contractual</td>
+                        </tr>
                         <tr>
                             <td>27</td>
-                            <td>Mrs Rency Annu Varhaese</td>
-                            <td>MSc, BSc, B.Ed</td>
+                            <td>Mrs. Priyanka Dixit</td>
+                            <td>MA B Ed</td>
                             <td>PRT</td>
-                            <td>20.08.2025</td>
+                            <td>22.06.2026</td>
                             <td>Contractual</td>
                         </tr>
-
                         <tr>
                             <td>28</td>
-                            <td>Mrs Aarthi Sharma</td>
-                            <td>MA, BA, B.Ed, NTT</td>
+                            <td>Mrs Anusha Mandhadi</td>
+                            <td>MBA B Ed</td>
                             <td>PRT</td>
-                            <td>25.08.2025</td>
+                            <td>22.06.2026</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>29</td>
+                            <td>Mrs Vedangi Vyas</td>
+                            <td>B Tech B Ed</td>
+                            <td>PRT</td>
+                            <td>27.06.2026</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>30</td>
+                            <td>Mrs Sayani Kundu</td>
+                            <td>MA B Ed NTT CTET</td>
+                            <td>PRT</td>
+                            <td>08.07.2026</td>
                             <td>Contractual</td>
                         </tr>
 
@@ -856,7 +840,7 @@
                     </tbody>
                 </table>
             </div>
-            <h4>NON –TEACHING STAFF</h4>
+            <h4>NON â€“TEACHING STAFF</h4>
 
             <div class="table-responsive">
                 <table class="table table-hover mb-5">
@@ -974,19 +958,27 @@
 
                         <tr>
                             <td>09</td>
-                            <td>Mr Prathap M</td>
-                            <td>MA, M Ed</td>
-                            <td>Clerk</td>
-                            <td>24.04.2024</td>
-                            <td>Probation</td>
-                        </tr>
-						<tr>
-                            <td>10</td>
                             <td>Mrs Koduru Sujana</td>
                             <td>MBA, Finance</td>
                             <td>Clerk</td>
                             <td>10.06.2024</td>
                             <td>Probation</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Mrs V Deepa</td>
+                            <td>MBA (HR)</td>
+                            <td>Clerk</td>
+                            <td>19.06.2026</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Mrs. Yashaswini P S</td>
+                            <td>BCA</td>
+                            <td>Clerk</td>
+                            <td>19.06.2026</td>
+                            <td>Contractual</td>
                         </tr>
 
                     </tbody>
@@ -1078,14 +1070,6 @@
 
                         <tr>
                             <td>09</td>
-                            <td>Mr Raja K</td>
-                            <td>9TH</td>
-                            <td>19.11.1984</td>
-                            <td>09.04.2018</td>
-                            <td>Permanent</td>
-                        </tr>
-                        <tr>
-                            <td>10</td>
                             <td>Mrs Gangarajamma</td>
                             <td>7th</td>
                             <td>18.06.1990</td>
@@ -1093,7 +1077,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>11</td>
+                            <td>10</td>
                             <td>Mrs Uma K</td>
                             <td>8th</td>
                             <td>17.10.1985</td>
@@ -1101,7 +1085,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>12</td>
+                            <td>11</td>
                             <td>Mrs Shanthi</td>
                             <td>10th</td>
                             <td>04.04.1981</td>
@@ -1109,7 +1093,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>13</td>
+                            <td>12</td>
                             <td>Mrs.Esther Rani</td>
                             <td>7th</td>
                             <td>27-07-1986</td>
@@ -1117,7 +1101,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>14</td>
+                            <td>13</td>
                             <td>Mrs Anurekha</td>
                             <td>7th</td>
                             <td>16-08-1982</td>
@@ -1125,7 +1109,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>15</td>
+                            <td>14</td>
                             <td>Mrs Sunitha</td>
                             <td>10th</td>
                             <td>01-05-1993</td>
@@ -1133,7 +1117,7 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>16</td>
+                            <td>15</td>
                             <td>Mr.Sangam Kumar</td>
                             <td>12th</td>
                             <td>30-06-1998</td>
@@ -1142,7 +1126,7 @@
                         </tr>
 
                         <tr>
-                            <td>17</td>
+                            <td>16</td>
                             <td>Mrs.Nadiyashree</td>
                             <td>10th</td>
                             <td>01-01-1987</td>
@@ -1150,32 +1134,16 @@
                             <td>Permanent</td>
                         </tr>
                         <tr>
-                            <td>18</td>
+                            <td>17</td>
                             <td>Mrs.Manimeghalai</td>
                             <td>10th</td>
                             <td>12-07-1991</td>
                             <td>01-04-2022</td>
                             <td>Permanent</td>
                         </tr>
-                        <tr>
-                            <td>19</td>
-                            <td>Mr.Arul Pandiyan V</td>
-                            <td>10th</td>
-                            <td>08-04-1998</td>
-                            <td>13-05-2022</td>
-                            <td>Permanent</td>
-                        </tr>
 
                         <tr>
-                            <td>20</td>
-                            <td>Mr Bhagyaraj</td>
-                            <td>7th</td>
-                            <td>12.06.1984</td>
-                            <td>23.08.2022</td>
-                            <td>Permanent</td>
-                        </tr>
-                        <tr>
-                            <td>21</td>
+                            <td>18</td>
                             <td>Mr Shivkumar Yadav</td>
                             <td>10th</td>
                             <td>07.03.1991</td>
@@ -1185,7 +1153,7 @@
 
 
                         <tr>
-                            <td>22</td>
+                            <td>19</td>
                             <td>Mr Rajeshwar K Pathak</td>
                             <td>SSLC</td>
                             <td>12.12.1998</td>
@@ -1193,7 +1161,7 @@
                             <td>Probation</td>
                         </tr>
                         <tr>
-                            <td>23</td>
+                            <td>20</td>
                             <td>Mr Nitesh kumarBaitha</td>
                             <td>SSLC</td>
                             <td>26.03.2001</td>
@@ -1201,7 +1169,7 @@
                             <td>Probation</td>
                         </tr>
                         <tr>
-                            <td>24</td>
+                            <td>21</td>
                             <td>Mr Shweta</td>
                             <td>SSLC</td>
                             <td>01.01.2001</td>
@@ -1209,7 +1177,7 @@
                             <td>Probation</td>
                         </tr>
                         <tr>
-                            <td>25</td>
+                            <td>22</td>
                             <td>Mr Akhilesh pal</td>
                             <td>SSLC</td>
                             <td>13.03.2002</td>
@@ -1217,7 +1185,7 @@
                             <td>Probation</td>
                         </tr>
                         <tr>
-                            <td>26</td>
+                            <td>23</td>
                             <td>Mr Mehak</td>
                             <td>SSLC</td>
                             <td>09.04.2002</td>
@@ -1225,7 +1193,7 @@
                             <td>Contractual</td>
                         </tr>
                         <tr>
-                            <td>27</td>
+                            <td>24</td>
                             <td>Mr Arsiyabhanu</td>
                             <td>SSLC</td>
                             <td>07.04.2002</td>
@@ -1234,7 +1202,7 @@
                         </tr>
 
                         <tr>
-                            <td>28</td>
+                            <td>25</td>
                             <td>Mr Reeta C</td>
                             <td>SSLC</td>
                             <td>20.12.1988</td>
@@ -1243,7 +1211,7 @@
                         </tr>
 
                         <tr>
-                            <td>29</td>
+                            <td>26</td>
                             <td>Mrs Girija Devi</td>
                             <td>SSLC</td>
                             <td>03.08.1998</td>
@@ -1252,11 +1220,27 @@
                         </tr>
 
                         <tr>
-                            <td>28</td>
-                            <td>Mrs Rajeshwari</td>
+                            <td>27</td>
+                            <td>Mr. Dharmendra Kumar</td>
                             <td>SSLC</td>
-                            <td>15.10.1997</td>
-                            <td>01.04.2025</td>
+                            <td>18.09.2005</td>
+                            <td>01.04.2026</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>28</td>
+                            <td>Mr Vishwanath Shivanand Kambale</td>
+                            <td>BA</td>
+                            <td>03.02.2000</td>
+                            <td>19.06.2026</td>
+                            <td>Contractual</td>
+                        </tr>
+                        <tr>
+                            <td>29</td>
+                            <td>Mrs Sarala</td>
+                            <td>II PUC</td>
+                            <td>20.08.1997</td>
+                            <td>22.06.2026</td>
                             <td>Contractual</td>
                         </tr>
 

@@ -65,6 +65,13 @@
         <div class="row mb-12">
 
          <div class="col-md">
+				<h5 class="mb-4">School Video</h5>
+				<div class="text-center my-4">
+				<iframe src="https://www.youtube.com/embed/Vv80DidnBUw" frameborder="0" allowfullscreen></iframe>
+				</div>
+			</div>
+
+         <div class="col-md">
 				<h5 class="mb-4">Annual Day Celebration on 21 Nov 25 part-I</h5>
 				<div class="text-center my-4">
 				<iframe src="https://www.youtube.com/embed/3YOroOqIsxY" frameborder="0" allowfullscreen></iframe>

@@ -64,10 +64,15 @@
            
 
            </div>
-           <br>-->
+           <br>
            <br>
            <div>
            <p><b>April & June Newsletter</b> -- <a href="pdf\apr-jun_newsletter.pdf">Click Here</a></p>
+
+           </div>-->
+            <br>
+           <div>
+           <p><b>Dec & Jan Newsletter</b> -- <a href="pdf\NEWSLETTER DEC-JAN.pdf">Click Here</a></p>
 
            </div>
            
