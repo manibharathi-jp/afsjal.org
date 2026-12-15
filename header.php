@@ -52,7 +52,7 @@
           <li class="dropdown"><a href=""><span>Academics <i class="bi bi-chevron-down"></i></span></a>
             <ul>
               <li><a href="facilities.php">Facilities</a></li>
-              <li><a href="pdf/Mandatory Disclosure Details _ SARAS 4.0 (2).pdf">Public Discloser</a></li>
+              <li><a href="pdf/Mandatory Public Disclosure.pdf">Mandatory Public Disclosure</a></li>
               <li><a href="newsletter.php">Newsletter</a></li>
 
             </ul>

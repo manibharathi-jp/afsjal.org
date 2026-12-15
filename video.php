@@ -72,6 +72,26 @@
 			</div>
 
          <div class="col-md">
+				<h5 class="mb-4">Annual Day Celebration 2026-27 part-I</h5>
+				<div class="text-center my-4">
+				<iframe src="https://www.youtube.com/embed/4JnZFVUIcE4" frameborder="0" allowfullscreen></iframe>
+				</div>
+			</div>
+			 <div class="col-md">
+                <h5 class="mb-4">Annual Day Celebration 2026-27 part-II</h5>
+				<div class="text-center my-4">
+				<iframe src="https://www.youtube.com/embed/EDfUkuYOos0" frameborder="0" allowfullscreen></iframe>
+				</div>
+            </div>
+
+         <div class="col-md">
+				<h5 class="mb-4">Summer Camp 2026-27</h5>
+				<div class="text-center my-4">
+				<iframe src="https://www.youtube.com/embed/8U29Aj1q2Kw" frameborder="0" allowfullscreen></iframe>
+				</div>
+			</div>
+
+         <div class="col-md">
 				<h5 class="mb-4">Annual Day Celebration on 21 Nov 25 part-I</h5>
 				<div class="text-center my-4">
 				<iframe src="https://www.youtube.com/embed/3YOroOqIsxY" frameborder="0" allowfullscreen></iframe>
