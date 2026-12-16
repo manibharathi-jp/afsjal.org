@@ -837,6 +837,27 @@ To engage young learners through a comprehensive curriculum that would enable pr
 </div>
 
 
+<!-- First Modal: Recruitment Notification (Walk-in Interview) -->
+<div class="modal fade" id="myModal_recruit" tabindex="-1" role="dialog" aria-labelledby="recruitModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg" style="margin: 100px auto;">
+    <div class="modal-content">
+      <div class="modal-header" style="background-color:rgb(188, 216, 236); color: black;">
+        <h5 class="modal-title" id="recruitModalLabel" style="font-weight:bold;">Recruitment Notification (Walk-in Interview)</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" style="min-height:30px;">
+        <img src="assets/RECRUIT.jpeg" alt="Recruitment Notification - Walk-in Interview 29 Dec 2026" class="img-fluid rounded" />
+      </div>
+      <div class="modal-body" style="min-height:30px;">
+        <img src="assets/QUALIFICATION.jpeg" alt="Qualification Requirements - Helpers" class="img-fluid rounded" />
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- Second Modal: TC Notice Alert -->
 <style>
   @keyframes flashBorder {
@@ -1027,8 +1048,13 @@ To engage young learners through a comprehensive curriculum that would enable pr
 
   <script>
   $(document).ready(function () {
-    // Show the first modal on page load
-    $('#myModal_tc').modal('show');
+    // Show the recruitment modal first on page load
+    $('#myModal_recruit').modal('show');
+
+    // Open TC notice modal when recruitment modal is closed
+    $('#myModal_recruit').on('hidden.bs.modal', function () {
+      $('#myModal_tc').modal('show');
+    });
 
     // Open TC notice modal when first modal is closed
     $('#myModal_tc').on('hidden.bs.modal', function () {
