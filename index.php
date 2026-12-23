@@ -846,6 +846,12 @@ To engage young learners through a comprehensive curriculum that would enable pr
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body" style="min-height:30px;">
+        <div class="d-grid gap-2">
+          <a href="pdf/APPLICATION_FORM_2026.pdf" target="_blank" rel="noopener" class="btn btn-danger btn-lg" style="font-weight:bold;">Application Form 2026 (PDF)</a>
+          <a href="pdf/QUALIFICATIONS_2026.pdf" target="_blank" rel="noopener" class="btn btn-primary btn-lg" style="font-weight:bold;">Qualifications for All Posts (PDF)</a>
+        </div>
+      </div>
+      <div class="modal-body" style="min-height:30px;">
         <img src="assets/RECRUIT.jpeg" alt="Recruitment Notification - Walk-in Interview 29 Dec 2026" class="img-fluid rounded" />
       </div>
       <div class="modal-body" style="min-height:30px;">
